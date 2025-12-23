@@ -2,7 +2,7 @@
 using namespace std;
 
 int main() {
-    setlocale(0, "");
+    setlocale(LC_ALL, "Rus");
     int choice, type, size;
     char symbol;
 
